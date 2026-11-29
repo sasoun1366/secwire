@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "82d35d281de805fe",
-   "title": "CISA Urges Immediate Ivanti Connect Secure Updates as Honeypots Log 105 Exploit Attempts",
-   "link": "https://thehackernews.com/2026/10/cisa-urges-immediate-ivanti-connect.html",
-   "source": "thn",
-   "kind": "story",
-   "at": "2026-10-15T11:55:24+00:00"
-  },
-  {
-   "id": "63f156514435ddb1",
-   "title": "Cisco patches new Secure Email Gateway zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-patches-actively-exploited-secure-email-gateway-zero-day/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-10-15T11:55:24+00:00"
-  },
-  {
-   "id": "1bf5de0535d6fafd",
-   "title": "CISA warns admins to immediately fix Ivanti flaw exploited as zero-day",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-admins-to-immediately-fix-ivanti-flaw-exploited-as-zero-day/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-10-15T11:55:24+00:00"
-  },
-  {
-   "id": "0201095cdfc9f9cc",
-   "title": "Ivanti ICS Zero-Day Attacks Highlight Vendor Patching Hurdles",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/ivanti-ics-zero-day-attacks-vendor-patching",
-   "source": "darkread",
-   "kind": "also",
-   "at": "2026-10-15T11:55:24+00:00"
-  },
-  {
    "id": "86ac28ba4711b617",
    "title": "China-Linked Hackers Exploited BeyondTrust Zero-Day to Take Over Remote Support Servers",
    "link": "https://thehackernews.com/2026/10/china-linked-hackers-exploited.html",
@@ -1408,10 +1376,41 @@
    "source": "secweek",
    "kind": "also",
    "at": "2026-11-28T15:45:11+00:00"
+  },
+  {
+   "id": "e1bafa56415478bd",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "source": "bleeping",
+   "kind": "story",
+   "at": "2026-11-29T15:46:20+00:00"
+  },
+  {
+   "id": "29ff3772e1fd1148",
+   "title": "Hex Package Manager Warns of Potential Data Breach",
+   "link": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-11-29T15:46:20+00:00"
+  },
+  {
+   "id": "885bbad72909177c",
+   "title": "100,000 Potentially Impacted by Colorado Data Breach",
+   "link": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-11-29T15:46:20+00:00"
+  },
+  {
+   "id": "b21b1ebc6fd50747",
+   "title": "1Password Hacked, Customer Data and",
+   "link": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2026-11-29T15:46:20+00:00"
   }
  ],
  "posts": [
-  "2026-10-30",
   "2026-10-31",
   "2026-11-01",
   "2026-11-02",
@@ -1440,6 +1439,7 @@
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-29"
  ]
 }
