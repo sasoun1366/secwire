@@ -1408,10 +1408,41 @@
    "source": "secweek",
    "kind": "also",
    "at": "2026-11-30T19:37:38+00:00"
+  },
+  {
+   "id": "737ec65b065ef491",
+   "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "source": "thn",
+   "kind": "story",
+   "at": "2026-11-30T20:51:53+00:00"
+  },
+  {
+   "id": "8e1bbed7c2d72584",
+   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-11-30T20:51:53+00:00"
+  },
+  {
+   "id": "e71e4468c99321ac",
+   "title": "New Boston Scientific data breach exposes personal, medical info",
+   "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-11-30T20:51:53+00:00"
+  },
+  {
+   "id": "d11aa1e0ed520c06",
+   "title": "'React2Keys' Campaign Plunders Org Credentials",
+   "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+   "source": "darkread",
+   "kind": "also",
+   "at": "2026-11-30T20:51:53+00:00"
   }
  ],
  "posts": [
-  "2026-11-01",
   "2026-11-02",
   "2026-11-03",
   "2026-11-04",
@@ -1440,6 +1471,7 @@
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ]
 }
