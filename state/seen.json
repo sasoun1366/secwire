@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "4f3e05cd75fb8c43",
-   "title": "Palo Alto Networks Patches PAN-OS Authenticated RCE Flaw Amid Active Exploitation",
-   "link": "https://thehackernews.com/2026/10/palo-alto-networks-patches-pan-os.html",
-   "source": "thn",
-   "kind": "story",
-   "at": "2026-10-17T11:03:14+00:00"
-  },
-  {
-   "id": "96c59736c1c013c9",
-   "title": "CISA KEV: Fortinet Multiple Products — Fortinet Multiple Products Path Traversal Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2025-61624",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-10-17T11:03:14+00:00"
-  },
-  {
-   "id": "62745a88e16124d3",
-   "title": "CISA KEV: BeyondTrust Remote Support — BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-102764",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-10-17T11:03:14+00:00"
-  },
-  {
-   "id": "3acb3c44b43eeb86",
-   "title": "BeyondTrust patches zero-day exploited in attacks since August",
-   "link": "https://www.bleepingcomputer.com/news/security/beyondtrust-patches-zero-day-exploited-in-attacks-since-august/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-10-17T11:03:14+00:00"
-  },
-  {
    "id": "9dd6c6cfa277f5af",
    "title": "AhsayCBS Flaws Exploited to Deploy Web Shells Get New Fixes After Incomplete Patches",
    "link": "https://thehackernews.com/2026/10/ahsaycbs-flaws-exploited-to-deploy-web.html",
@@ -1440,10 +1408,41 @@
    "source": "darkread",
    "kind": "also",
    "at": "2026-11-30T20:51:53+00:00"
+  },
+  {
+   "id": "0606304a3628df75",
+   "title": "WAGO OS Linux",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+   "source": "cisakev",
+   "kind": "story",
+   "at": "2026-12-02T03:19:36+00:00"
+  },
+  {
+   "id": "5db957412935e516",
+   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2026-12-02T03:19:36+00:00"
+  },
+  {
+   "id": "8e5011cdfb08531e",
+   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2026-12-02T03:19:36+00:00"
+  },
+  {
+   "id": "84a17f05d1ab6803",
+   "title": "easyDNS Data Breach Impacts Customer Information",
+   "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-12-02T03:19:36+00:00"
   }
  ],
  "posts": [
-  "2026-11-02",
   "2026-11-03",
   "2026-11-04",
   "2026-11-05",
@@ -1472,6 +1471,7 @@
   "2026-11-28",
   "2026-11-29",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-02"
  ]
 }
