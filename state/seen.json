@@ -2,70 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "38d9aa30aa7a1082",
-   "title": "Unpatched Broadcom Wi-Fi Flaw Lets Attackers in Range Run Code as Root on Routers",
-   "link": "https://thehackernews.com/2026/10/unpatched-broadcom-wi-fi-flaw-lets.html",
-   "source": "thn",
-   "kind": "story",
-   "at": "2026-10-19T13:47:52+00:00"
-  },
-  {
-   "id": "45e40fbc8870d2b3",
-   "title": "Hackers steal customer data from major Russian hosting provider FirstVDS",
-   "link": "https://therecord.media/russia-cyberattack-firstvds-cloud",
-   "source": "record",
-   "kind": "also",
-   "at": "2026-10-19T13:47:52+00:00"
-  },
-  {
-   "id": "523e54fc66b26b3f",
-   "title": "In Other News: ICS-Sniper Attack, Hacking XWorm Malware Operators, $250k Chrome Exploit",
-   "link": "https://www.securityweek.com/in-other-news-ics-sniper-attack-hacking-xworm-malware-operators-250k-chrome-exploit/",
-   "source": "secweek",
-   "kind": "also",
-   "at": "2026-10-19T13:47:52+00:00"
-  },
-  {
-   "id": "7f7602f2fac5dec7",
-   "title": "Critical BlockStrap flaw lets hackers run code on Magento servers",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-blockstrap-flaw-lets-hackers-run-code-on-magento-servers/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-10-19T13:47:52+00:00"
-  },
-  {
-   "id": "386e0a37032525e7",
-   "title": "Hackers Exploit Plex2Shell Flaws to Install Crypto Miners and Linux Proxy Backdoor",
-   "link": "https://thehackernews.com/2026/10/hackers-exploit-plex2shell-flaws-to.html",
-   "source": "thn",
-   "kind": "story",
-   "at": "2026-10-20T11:56:58+00:00"
-  },
-  {
-   "id": "f334ed15d7e691ae",
-   "title": "Siemens Software Center Vulnerability Exploited in ClickFix Malware Attacks",
-   "link": "https://www.securityweek.com/siemens-software-center-vulnerability-exploited-in-clickfix-malware-attacks/",
-   "source": "secweek",
-   "kind": "also",
-   "at": "2026-10-20T11:56:58+00:00"
-  },
-  {
-   "id": "7aace1fdcc93d9a5",
-   "title": "Hackers exploit SiteGuard WAF flaw to run commands as admins",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-siteguard-waf-flaw-to-run-commands-as-system-root/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-10-20T11:56:58+00:00"
-  },
-  {
-   "id": "c6fc940f470f30d4",
-   "title": "Microsoft: October Windows Server updates break Exchange sign-in, mail flow",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-october-windows-server-updates-cause-exchange-issues/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-10-20T11:56:58+00:00"
-  },
-  {
    "id": "d3ff41462ebd1b18",
    "title": "Qilin and INC Ransomware Groups Exploit Palo Alto Networks Flaw to Bypass MFA",
    "link": "https://thehackernews.com/2026/10/qilin-and-inc-ransomware-groups-exploit.html",
@@ -1440,10 +1376,41 @@
    "source": "cisakev",
    "kind": "also",
    "at": "2026-12-03T08:01:58+00:00"
+  },
+  {
+   "id": "b0cb8ea63ac39565",
+   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "source": "thn",
+   "kind": "story",
+   "at": "2026-12-04T15:13:15+00:00"
+  },
+  {
+   "id": "819cf9ef5033e91f",
+   "title": "Hackers now exploiting critical Veeam flaws patched in August",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-04T15:13:15+00:00"
+  },
+  {
+   "id": "0f79da6a6f4c5f04",
+   "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+   "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-12-04T15:13:15+00:00"
+  },
+  {
+   "id": "928df1e5d4c29f00",
+   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+   "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-12-04T15:13:15+00:00"
   }
  ],
  "posts": [
-  "2026-11-04",
   "2026-11-05",
   "2026-11-06",
   "2026-11-07",
@@ -1472,6 +1439,7 @@
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ]
 }
