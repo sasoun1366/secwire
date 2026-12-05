@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "d3ff41462ebd1b18",
-   "title": "Qilin and INC Ransomware Groups Exploit Palo Alto Networks Flaw to Bypass MFA",
-   "link": "https://thehackernews.com/2026/10/qilin-and-inc-ransomware-groups-exploit.html",
-   "source": "thn",
-   "kind": "story",
-   "at": "2026-10-21T12:11:28+00:00"
-  },
-  {
-   "id": "be3c04107c7e7c69",
-   "title": "CISA KEV: EG Secure Solutions SiteGuard Server Edition — EG Secure Solutions SiteGuard Server Edition OS Command Injection Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-106931",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-10-21T12:11:28+00:00"
-  },
-  {
-   "id": "44235babcea02b3c",
-   "title": "CISA KEV: Plex Media Server — Plex Media Server External Control of File Name or Path Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-96656",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-10-21T12:11:28+00:00"
-  },
-  {
-   "id": "d0bb2ac3bf820554",
-   "title": "CISA KEV: Plex Media Server — Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-96654",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-10-21T12:11:28+00:00"
-  },
-  {
    "id": "9c757d76e1fde048",
    "title": "CISA Orders Federal Agencies to Patch Exploited Plex2Shell, Siemens, and SiteGuard Flaws",
    "link": "https://thehackernews.com/2026/10/cisa-orders-federal-agencies-to-patch.html",
@@ -1408,10 +1376,41 @@
    "source": "secweek",
    "kind": "also",
    "at": "2026-12-04T15:13:15+00:00"
+  },
+  {
+   "id": "794abbc29a553dd3",
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "source": "thn",
+   "kind": "story",
+   "at": "2026-12-05T15:51:44+00:00"
+  },
+  {
+   "id": "b1e70e851b92dd27",
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-05T15:51:44+00:00"
+  },
+  {
+   "id": "18bf247060831fc6",
+   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-05T15:51:44+00:00"
+  },
+  {
+   "id": "96ef331f9d0d3e9e",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-05T15:51:44+00:00"
   }
  ],
  "posts": [
-  "2026-11-05",
   "2026-11-06",
   "2026-11-07",
   "2026-11-08",
@@ -1440,6 +1439,7 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ]
 }
