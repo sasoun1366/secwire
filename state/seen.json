@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "9c757d76e1fde048",
-   "title": "CISA Orders Federal Agencies to Patch Exploited Plex2Shell, Siemens, and SiteGuard Flaws",
-   "link": "https://thehackernews.com/2026/10/cisa-orders-federal-agencies-to-patch.html",
-   "source": "thn",
-   "kind": "story",
-   "at": "2026-10-22T12:14:52+00:00"
-  },
-  {
-   "id": "244f8474d95cdeff",
-   "title": "Critical PHP Vulnerability (CVE-2026-109618, CVE-2026-109619) [infocon yellow], (Wed, Oct 21st)",
-   "link": "https://isc.sans.edu/diary/rss/33440",
-   "source": "sansisc",
-   "kind": "also",
-   "at": "2026-10-22T12:14:52+00:00"
-  },
-  {
-   "id": "39ba27c564ed6f77",
-   "title": "High-Severity Flaws Exploited in Three Days as Ransomware Dominates Q3: Rapid7",
-   "link": "https://www.securityweek.com/high-severity-flaws-exploited-in-three-days-as-ransomware-dominates-q3-rapid7/",
-   "source": "secweek",
-   "kind": "also",
-   "at": "2026-10-22T12:14:52+00:00"
-  },
-  {
-   "id": "cfb1741e5f096920",
-   "title": "CISA KEV: Plex Media Server — Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-96655",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-10-22T12:14:52+00:00"
-  },
-  {
    "id": "7920d2b5ba9047b9",
    "title": "Arista patches new VeloCloud Orchestrator zero-day exploited in attacks",
    "link": "https://www.bleepingcomputer.com/news/security/arista-patches-new-velocloud-orchestrator-zero-day-exploited-in-attacks/",
@@ -1408,10 +1376,41 @@
    "source": "bleeping",
    "kind": "also",
    "at": "2026-12-05T15:51:44+00:00"
+  },
+  {
+   "id": "963e8024d296be3b",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "source": "thn",
+   "kind": "story",
+   "at": "2026-12-06T15:52:46+00:00"
+  },
+  {
+   "id": "147ad38c254e93f2",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-06T15:52:46+00:00"
+  },
+  {
+   "id": "bcaf6bb97b26dded",
+   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-12-06T15:52:46+00:00"
+  },
+  {
+   "id": "d6482b04f11056ed",
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-06T15:52:46+00:00"
   }
  ],
  "posts": [
-  "2026-11-06",
   "2026-11-07",
   "2026-11-08",
   "2026-11-09",
@@ -1440,6 +1439,7 @@
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-05"
+  "2026-12-05",
+  "2026-12-06"
  ]
 }
