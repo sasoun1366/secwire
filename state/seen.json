@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "7920d2b5ba9047b9",
-   "title": "Arista patches new VeloCloud Orchestrator zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/arista-patches-new-velocloud-orchestrator-zero-day-exploited-in-attacks/",
-   "source": "bleeping",
-   "kind": "story",
-   "at": "2026-10-23T11:55:59+00:00"
-  },
-  {
-   "id": "7bf27b4ab8ebadb0",
-   "title": "PHP2Shell Exploit Attempts Hit Millions as Attackers Try to Deploy Mirai Malware",
-   "link": "https://thehackernews.com/2026/10/php2shell-exploit-attempts-hit-millions.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-10-23T11:55:59+00:00"
-  },
-  {
-   "id": "eeae3503a90d0662",
-   "title": "Critical FortiSIEM Flaw Gets Public Exploit PoC for Unauthenticated Remote Code Execution",
-   "link": "https://thehackernews.com/2026/10/critical-fortisiem-flaw-gets-public.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-10-23T11:55:59+00:00"
-  },
-  {
-   "id": "20aeec4b6cfe52ac",
-   "title": "Arista Warns of Critical VeloCloud SQL Injection Zero-Day Exploited in Attacks",
-   "link": "https://thehackernews.com/2026/10/arista-warns-of-critical-velocloud-sql.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-10-23T11:55:59+00:00"
-  },
-  {
    "id": "861cb470c1bf6359",
    "title": "CISA Flags Two Actively Exploited Critical Flaws in Collabora Online and Arista VeloCloud",
    "link": "https://thehackernews.com/2026/10/cisa-flags-two-actively-exploited.html",
@@ -1408,10 +1376,41 @@
    "source": "bleeping",
    "kind": "also",
    "at": "2026-12-06T15:52:46+00:00"
+  },
+  {
+   "id": "a9524efde849fc43",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "source": "thn",
+   "kind": "story",
+   "at": "2026-12-07T20:03:21+00:00"
+  },
+  {
+   "id": "2c22c93a6e3b7ba7",
+   "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+   "source": "darkread",
+   "kind": "also",
+   "at": "2026-12-07T20:03:21+00:00"
+  },
+  {
+   "id": "4b0608e962100d2a",
+   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-07T20:03:21+00:00"
+  },
+  {
+   "id": "682d7c9b73c69c7d",
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-07T20:03:21+00:00"
   }
  ],
  "posts": [
-  "2026-11-07",
   "2026-11-08",
   "2026-11-09",
   "2026-11-10",
@@ -1440,6 +1439,7 @@
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ]
 }
