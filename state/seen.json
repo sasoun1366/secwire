@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "1917521dcc6ac424",
-   "title": "PHP2Shell security flaws now sucessfully exploited in the wild",
-   "link": "https://www.bleepingcomputer.com/news/security/php2shell-security-flaws-now-sucessfully-exploited-in-the-wild/",
-   "source": "bleeping",
-   "kind": "story",
-   "at": "2026-10-26T13:26:44+00:00"
-  },
-  {
-   "id": "bafe8233f77a8b00",
-   "title": "Unpatched Tailscale SSH Flaws Could Let a Hacked Device Reach Root on Other Servers",
-   "link": "https://thehackernews.com/2026/10/unpatched-tailscale-ssh-flaws-could-let.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-10-26T13:26:44+00:00"
-  },
-  {
-   "id": "69153be8d8993120",
-   "title": "Two CVSS 9.0 Linux KSMBD RCE Flaws Disclosed on Public Mailing Lists Before Kernel Fixes",
-   "link": "https://thehackernews.com/2026/10/two-cvss-90-linux-ksmbd-rce-flaws.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-10-26T13:26:44+00:00"
-  },
-  {
-   "id": "499a9d1b27f5e957",
-   "title": "uCreator Android Spyware Can Steal Telegram 2FA Passwords and Clone WeChat Accounts",
-   "link": "https://thehackernews.com/2026/10/ucreator-android-spyware-can-steal.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-10-26T13:26:44+00:00"
-  },
-  {
    "id": "32e8e78bd03db520",
    "title": "CISA Confirms Active Exploitation of Two PHP2Shell Flaws Enabling Remote Code Execution",
    "link": "https://thehackernews.com/2026/10/cisa-confirms-active-exploitation-of.html",
@@ -1408,10 +1376,41 @@
    "source": "krebs",
    "kind": "also",
    "at": "2026-12-09T21:30:56+00:00"
+  },
+  {
+   "id": "d58213b99919c2a9",
+   "title": "Sunhillo Sureline",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+   "source": "cisakev",
+   "kind": "story",
+   "at": "2026-12-10T23:19:30+00:00"
+  },
+  {
+   "id": "5af8107031350e61",
+   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-10T23:19:30+00:00"
+  },
+  {
+   "id": "47db038e5ff1c9ae",
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-10T23:19:30+00:00"
+  },
+  {
+   "id": "ba44d1bc7daf3895",
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2026-12-10T23:19:30+00:00"
   }
  ],
  "posts": [
-  "2026-11-10",
   "2026-11-11",
   "2026-11-12",
   "2026-11-13",
@@ -1440,6 +1439,7 @@
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ]
 }
