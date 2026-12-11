@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "32e8e78bd03db520",
-   "title": "CISA Confirms Active Exploitation of Two PHP2Shell Flaws Enabling Remote Code Execution",
-   "link": "https://thehackernews.com/2026/10/cisa-confirms-active-exploitation-of.html",
-   "source": "thn",
-   "kind": "story",
-   "at": "2026-10-27T12:33:51+00:00"
-  },
-  {
-   "id": "865d727c09733149",
-   "title": "CISA confirms PHP2Shell vulnerabilities now exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-php2shell-vulnerabilities-now-exploited-in-attacks/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-10-27T12:33:51+00:00"
-  },
-  {
-   "id": "1483a4ee42e5a9c5",
-   "title": "iOS, macOS 27.2 Patch 286 Bugs; Fix for Exploited Flaw Backported to iOS 18",
-   "link": "https://www.securityweek.com/ios-macos-27-2-patch-286-bugs-fix-for-exploited-flaw-backported-to-ios-18/",
-   "source": "secweek",
-   "kind": "also",
-   "at": "2026-10-27T12:33:51+00:00"
-  },
-  {
-   "id": "277318e5e0feb42d",
-   "title": "CISA KEV: PHP Group PHP — PHP Memory Corruption Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-109618",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-10-27T12:33:51+00:00"
-  },
-  {
    "id": "ee5d08a904b97bf5",
    "title": "ShinyHunters-Exploited Oracle PeopleSoft Zero-Day Turns Out to Be Three Chained Flaws",
    "link": "https://thehackernews.com/2026/10/shinyhunters-exploited-oracle.html",
@@ -1408,10 +1376,41 @@
    "source": "thn",
    "kind": "also",
    "at": "2026-12-10T23:19:30+00:00"
+  },
+  {
+   "id": "27b778f62c3ed896",
+   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+   "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "source": "thn",
+   "kind": "story",
+   "at": "2026-12-11T23:49:51+00:00"
+  },
+  {
+   "id": "35db8224ba0e0adb",
+   "title": "Hitachi Energy RTU500 series CMU",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+   "source": "cisakev",
+   "kind": "also",
+   "at": "2026-12-11T23:49:51+00:00"
+  },
+  {
+   "id": "a1c0e1bf0745ca74",
+   "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+   "source": "cisakev",
+   "kind": "also",
+   "at": "2026-12-11T23:49:51+00:00"
+  },
+  {
+   "id": "55b35827b395e1c5",
+   "title": "Sungrow Logger1000A",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+   "source": "cisakev",
+   "kind": "also",
+   "at": "2026-12-11T23:49:51+00:00"
   }
  ],
  "posts": [
-  "2026-11-11",
   "2026-11-12",
   "2026-11-13",
   "2026-11-14",
@@ -1440,6 +1439,7 @@
   "2026-12-07",
   "2026-12-08",
   "2026-12-10",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-12"
  ]
 }
