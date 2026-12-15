@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "c60ac64dcf9ef725",
-   "title": "CISA Adds Actively Exploited GitLab RCE and Cisco Firewall DoS Flaws to KEV",
-   "link": "https://thehackernews.com/2026/10/cisa-adds-actively-exploited-gitlab-rce.html",
-   "source": "thn",
-   "kind": "story",
-   "at": "2026-10-30T13:19:52+00:00"
-  },
-  {
-   "id": "8580e0310d8c1f0c",
-   "title": "CISA says max severity GitLab flaw now exploited in the wild",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-max-severity-gitlab-flaw-in-attacks/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-10-30T13:19:52+00:00"
-  },
-  {
-   "id": "ddfdee1bbdfc8eb0",
-   "title": "Hackers exploit Cisco SD-WAN flaw to deploy custom KeyDrift malware",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-cisco-sd-wan-flaw-to-deploy-custom-keydrift-malware/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-10-30T13:19:52+00:00"
-  },
-  {
-   "id": "9d0f255e1693cce2",
-   "title": "CISA KEV: Cisco Secure Firewall ASA Software and Cisco Secure FTD Software — Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-76418",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-10-30T13:19:52+00:00"
-  },
-  {
    "id": "6b80993e6b512bcf",
    "title": "China-Linked Hackers Exploited VMware ESX Zero-Day to Reduce Audit Trail Visibility",
    "link": "https://thehackernews.com/2026/10/china-linked-hackers-exploited-vmware.html",
@@ -1408,10 +1376,41 @@
    "source": "cisakev",
    "kind": "also",
    "at": "2026-12-13T22:04:14+00:00"
+  },
+  {
+   "id": "7d3fe0131f829b1c",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "source": "thn",
+   "kind": "story",
+   "at": "2026-12-15T02:27:07+00:00"
+  },
+  {
+   "id": "3ec66a778c4ac531",
+   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-15T02:27:07+00:00"
+  },
+  {
+   "id": "615a05a0ad440149",
+   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-12-15T02:27:07+00:00"
+  },
+  {
+   "id": "411f375d792721ed",
+   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-15T02:27:07+00:00"
   }
  ],
  "posts": [
-  "2026-11-14",
   "2026-11-15",
   "2026-11-16",
   "2026-11-17",
@@ -1440,6 +1439,7 @@
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ]
 }
