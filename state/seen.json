@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "6b80993e6b512bcf",
-   "title": "China-Linked Hackers Exploited VMware ESX Zero-Day to Reduce Audit Trail Visibility",
-   "link": "https://thehackernews.com/2026/10/china-linked-hackers-exploited-vmware.html",
-   "source": "thn",
-   "kind": "story",
-   "at": "2026-10-31T12:56:16+00:00"
-  },
-  {
-   "id": "3a621d0b9596af61",
-   "title": "CISA KEV: Ivanti Connect Secure — Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-111357",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-10-31T12:56:16+00:00"
-  },
-  {
-   "id": "c907e5a9cc439d38",
-   "title": "CISA KEV: Ivanti Connect Secure — Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-118527",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-10-31T12:56:16+00:00"
-  },
-  {
-   "id": "0435997a0826ea8b",
-   "title": "CISA KEV: Linux Kernel — Linux Kernel Missing Initialization of a Variable Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-46300",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-10-31T12:56:16+00:00"
-  },
-  {
    "id": "2e41301a7f04ee01",
    "title": "Attackers Chain Three Ivanti Connect Secure Flaws to Gain Unauthenticated Root Access",
    "link": "https://thehackernews.com/2026/10/attackers-chain-three-ivanti-connect.html",
@@ -1408,10 +1376,25 @@
    "source": "bleeping",
    "kind": "also",
    "at": "2026-12-15T02:27:07+00:00"
+  },
+  {
+   "id": "9c4a40709e274759",
+   "title": "Schneider Electric Google Brotli Decoder",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+   "source": "cisakev",
+   "kind": "story",
+   "at": "2026-12-16T02:31:28+00:00"
+  },
+  {
+   "id": "b16fb1dda57c03e0",
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2026-12-16T02:31:28+00:00"
   }
  ],
  "posts": [
-  "2026-11-15",
   "2026-11-16",
   "2026-11-17",
   "2026-11-18",
@@ -1440,6 +1423,7 @@
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ]
 }
