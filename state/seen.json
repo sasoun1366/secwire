@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "2e41301a7f04ee01",
-   "title": "Attackers Chain Three Ivanti Connect Secure Flaws to Gain Unauthenticated Root Access",
-   "link": "https://thehackernews.com/2026/10/attackers-chain-three-ivanti-connect.html",
-   "source": "thn",
-   "kind": "story",
-   "at": "2026-11-01T13:41:30+00:00"
-  },
-  {
-   "id": "8f1d232cbe339f61",
-   "title": "New Android SMS of Death exploit can remotely crash unpatched phones",
-   "link": "https://www.bleepingcomputer.com/news/security/new-android-sms-of-death-exploit-can-remotely-crash-unpatched-phones/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-11-01T13:41:30+00:00"
-  },
-  {
-   "id": "e1a1eee6306fe84d",
-   "title": "CISA KEV: GitLab Community Edition and Enterprise Edition — GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-97229",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-11-01T13:41:30+00:00"
-  },
-  {
-   "id": "e729a4a18855f29d",
-   "title": "Max-Severity GitLab Vulnerability Exploited Against Alpine Linux",
-   "link": "https://www.securityweek.com/max-severity-gitlab-vulnerability-exploited-against-alpine-linux/",
-   "source": "secweek",
-   "kind": "also",
-   "at": "2026-11-01T13:41:30+00:00"
-  },
-  {
    "id": "9ec449b04a541b6f",
    "title": "Ivanti Patches Two More Zero-Days Exploited in Connect Secure Attack Chain",
    "link": "https://www.securityweek.com/ivanti-patches-two-more-zero-days-exploited-in-connect-secure-attack-chain/",
@@ -1392,10 +1360,41 @@
    "source": "thn",
    "kind": "also",
    "at": "2026-12-16T02:31:28+00:00"
+  },
+  {
+   "id": "6bfa132c7619b150",
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "source": "cisakev",
+   "kind": "story",
+   "at": "2026-12-17T13:37:57+00:00"
+  },
+  {
+   "id": "aceeb2af86dd50c4",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2026-12-17T13:37:57+00:00"
+  },
+  {
+   "id": "64f8f5d58f8eb9b0",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2026-12-17T13:37:57+00:00"
+  },
+  {
+   "id": "72a28a83a9fb31b9",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-17T13:37:57+00:00"
   }
  ],
  "posts": [
-  "2026-11-16",
   "2026-11-17",
   "2026-11-18",
   "2026-11-19",
@@ -1424,6 +1423,7 @@
   "2026-12-13",
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ]
 }
