@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "55fefe05988408ae",
-   "title": "CISA flags WordPress RCE flaw as actively exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-flags-wordpress-rce-flaw-as-actively-exploited-in-attacks/",
-   "source": "bleeping",
-   "kind": "story",
-   "at": "2026-11-04T14:47:10+00:00"
-  },
-  {
-   "id": "5de5fce636517052",
-   "title": "Attackers Exploit Critical Siemens IoT2050 Flaw to Plant Remote Command Backdoors",
-   "link": "https://thehackernews.com/2026/11/attackers-exploit-critical-siemens.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-04T14:47:10+00:00"
-  },
-  {
-   "id": "3efad88d7959ee23",
-   "title": "Synology NAS Devices Targeted in Ransomware Attacks Exploiting Patched DSM Flaw",
-   "link": "https://thehackernews.com/2026/11/synology-nas-devices-targeted-in.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-04T14:47:10+00:00"
-  },
-  {
-   "id": "6bd3caf46c9fe07a",
-   "title": "Attackers Target Unpatched CryptoPayment Gateway Flaw That Can Expose Wallet Credentials",
-   "link": "https://thehackernews.com/2026/11/attackers-target-unpatched.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-04T14:47:10+00:00"
-  },
-  {
    "id": "ca9aeaa0b78dbc3b",
    "title": "Hackers Exploit Patched Apple Flaw to Deliver Info-Stealing Malware, CISA Says",
    "link": "https://thehackernews.com/2026/11/hackers-exploit-patched-apple-flaw-to.html",
@@ -1368,10 +1336,33 @@
    "source": "thn",
    "kind": "also",
    "at": "2026-12-19T12:38:55+00:00"
+  },
+  {
+   "id": "76bdf29106ba5dd9",
+   "title": "Lantronix Inc. EDS5000",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+   "source": "cisakev",
+   "kind": "story",
+   "at": "2026-12-20T12:44:53+00:00"
+  },
+  {
+   "id": "ab7c4deeeea204e9",
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-12-20T12:44:53+00:00"
+  },
+  {
+   "id": "738386c457986e92",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-20T12:44:53+00:00"
   }
  ],
  "posts": [
-  "2026-11-19",
   "2026-11-20",
   "2026-11-21",
   "2026-11-22",
@@ -1400,6 +1391,7 @@
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ]
 }
