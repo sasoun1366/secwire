@@ -2,70 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "ca9aeaa0b78dbc3b",
-   "title": "Hackers Exploit Patched Apple Flaw to Deliver Info-Stealing Malware, CISA Says",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-patched-apple-flaw-to.html",
-   "source": "thn",
-   "kind": "story",
-   "at": "2026-11-05T14:51:37+00:00"
-  },
-  {
-   "id": "9090bc6886f2df52",
-   "title": "Zyxel Switch Hacks Blamed on Patched Flaw Actually Exploited a Zero-Day",
-   "link": "https://www.securityweek.com/zyxel-switch-hacks-blamed-on-patched-flaw-actually-exploited-a-zero-day/",
-   "source": "secweek",
-   "kind": "also",
-   "at": "2026-11-05T14:51:37+00:00"
-  },
-  {
-   "id": "b5d6b1928102cf23",
-   "title": "Zyxel fixes zero-day exploited to hack nearly 1,000 network switches",
-   "link": "https://www.bleepingcomputer.com/news/security/zyxel-fixes-zero-day-exploited-to-hack-nearly-1-000-network-switches/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-11-05T14:51:37+00:00"
-  },
-  {
-   "id": "3e4ee53cb6052c3d",
-   "title": "CISA KEV: Apple Multiple Products — Apple Multiple Products Improper Authentication Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2024-27834",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-11-05T14:51:37+00:00"
-  },
-  {
-   "id": "6a80400075813e00",
-   "title": "Zyxel GS1900 Patch Fails to Block Zero-Day Exploit Allowing Root Command Execution",
-   "link": "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
-   "source": "thn",
-   "kind": "story",
-   "at": "2026-11-06T14:29:52+00:00"
-  },
-  {
-   "id": "079c39f60933c64d",
-   "title": "OpenSSH flaw lets attackers log into password-disabled Linux accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/openssh-flaw-lets-attackers-log-into-password-disabled-linux-accounts/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-11-06T14:29:52+00:00"
-  },
-  {
-   "id": "a2ac72706ded7f49",
-   "title": "CISA KEV: WordPress WordPress Core — WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-119977",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-11-06T14:29:52+00:00"
-  },
-  {
-   "id": "91ac1e9f7cb0f900",
-   "title": "Vulnerability Scans for Older Cisco IOS Vulnerability / Opt-Out Headers, (Thu, Nov 5th)",
-   "link": "https://isc.sans.edu/diary/rss/33492",
-   "source": "sansisc",
-   "kind": "also",
-   "at": "2026-11-06T14:29:52+00:00"
-  },
-  {
    "id": "240dbe2506f580b4",
    "title": "CISA KEV: SonicWall SonicOS SSLVPN — SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
    "link": "https://www.cve.org/CVERecord?id=CVE-2026-19868",
@@ -1360,10 +1296,41 @@
    "source": "bleeping",
    "kind": "also",
    "at": "2026-12-20T12:44:53+00:00"
+  },
+  {
+   "id": "b0b02a53e46bcca6",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "source": "bleeping",
+   "kind": "story",
+   "at": "2026-12-21T15:57:14+00:00"
+  },
+  {
+   "id": "8824e46d631b46ec",
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-12-21T15:57:14+00:00"
+  },
+  {
+   "id": "aff901cdb71b9d98",
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2026-12-21T15:57:14+00:00"
+  },
+  {
+   "id": "2723e50db5d0658e",
+   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+   "source": "darkread",
+   "kind": "also",
+   "at": "2026-12-21T15:57:14+00:00"
   }
  ],
  "posts": [
-  "2026-11-20",
   "2026-11-21",
   "2026-11-22",
   "2026-11-23",
@@ -1392,6 +1359,7 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ]
 }
