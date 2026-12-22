@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "240dbe2506f580b4",
-   "title": "CISA KEV: SonicWall SonicOS SSLVPN — SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-   "link": "https://www.cve.org/CVERecord?id=CVE-2026-19868",
-   "source": "cisakev",
-   "kind": "story",
-   "at": "2026-11-07T13:24:58+00:00"
-  },
-  {
-   "id": "5c5e9bb0b1fa603f",
-   "title": "SonicWall Patches Exploited SonicOS Vulnerability That Weakens VPN Logins",
-   "link": "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/",
-   "source": "secweek",
-   "kind": "also",
-   "at": "2026-11-07T13:24:58+00:00"
-  },
-  {
-   "id": "dd02ae6c2d6ab916",
-   "title": "Hackers Target OpenSSH SSHole Flaw Within Hours of Disclosure, Gain Root on Honeypot",
-   "link": "https://thehackernews.com/2026/11/hackers-exploited-openssh-sshole-flaw.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-07T13:24:58+00:00"
-  },
-  {
-   "id": "d9313acc2d0e025f",
-   "title": "SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-11-07T13:24:58+00:00"
-  },
-  {
    "id": "bba05fc1c9a95d0c",
    "title": "SonicWall Won't Patch EoL GMS Flaws That Could Expose Files, Alter Database Records",
    "link": "https://thehackernews.com/2026/11/sonicwall-wont-patch-eol-gms-flaws-that.html",
@@ -1328,10 +1296,41 @@
    "source": "darkread",
    "kind": "also",
    "at": "2026-12-21T15:57:14+00:00"
+  },
+  {
+   "id": "4f2617841c6f486b",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "source": "thn",
+   "kind": "story",
+   "at": "2026-12-22T14:28:44+00:00"
+  },
+  {
+   "id": "572be84c453dceca",
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-22T14:28:44+00:00"
+  },
+  {
+   "id": "56bf330fac9b8674",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-12-22T14:28:44+00:00"
+  },
+  {
+   "id": "34d8a5000015830b",
+   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without",
+   "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-12-22T14:28:44+00:00"
   }
  ],
  "posts": [
-  "2026-11-21",
   "2026-11-22",
   "2026-11-23",
   "2026-11-24",
@@ -1360,6 +1359,7 @@
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ]
 }
