@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "bba05fc1c9a95d0c",
-   "title": "SonicWall Won't Patch EoL GMS Flaws That Could Expose Files, Alter Database Records",
-   "link": "https://thehackernews.com/2026/11/sonicwall-wont-patch-eol-gms-flaws-that.html",
-   "source": "thn",
-   "kind": "story",
-   "at": "2026-11-08T13:45:04+00:00"
-  },
-  {
-   "id": "6b27e4b0b5c0948a",
-   "title": "OpenSSH Rushes Patches for ‘SSHole’ Authentication Bypass",
-   "link": "https://www.securityweek.com/openssh-rushes-patches-for-sshole-authentication-bypass/",
-   "source": "secweek",
-   "kind": "also",
-   "at": "2026-11-08T13:45:04+00:00"
-  },
-  {
-   "id": "71d2d4992692edcf",
-   "title": "Fake security tools on GitHub push backdoors and infostealers",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-security-tools-on-github-push-backdoors-and-infostealers/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-11-08T13:45:04+00:00"
-  },
-  {
-   "id": "b30706579ad45000",
-   "title": "D-Link warns of multiple zero-days in DGS-3130 Series switches",
-   "link": "https://www.bleepingcomputer.com/news/security/d-link-warns-of-multiple-zero-days-in-dgs-3130-series-switches/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-11-08T13:45:04+00:00"
-  },
-  {
    "id": "0d4871ea50bb08c5",
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/11/06/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -1328,10 +1296,41 @@
    "source": "secweek",
    "kind": "also",
    "at": "2026-12-22T14:28:44+00:00"
+  },
+  {
+   "id": "30bd929eae44247f",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "source": "secweek",
+   "kind": "story",
+   "at": "2026-12-23T14:11:46+00:00"
+  },
+  {
+   "id": "53bdeced2c922910",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-23T14:11:46+00:00"
+  },
+  {
+   "id": "25bdb940f25b30c8",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2026-12-23T14:11:46+00:00"
+  },
+  {
+   "id": "8186ee967d451130",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2026-12-23T14:11:46+00:00"
   }
  ],
  "posts": [
-  "2026-11-22",
   "2026-11-23",
   "2026-11-24",
   "2026-11-25",
@@ -1360,6 +1359,7 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ]
 }
