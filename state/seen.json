@@ -1328,10 +1328,41 @@
    "source": "thn",
    "kind": "also",
    "at": "2026-12-23T14:11:46+00:00"
+  },
+  {
+   "id": "9c51bc8f48cf6f05",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "source": "thn",
+   "kind": "story",
+   "at": "2026-12-24T14:14:01+00:00"
+  },
+  {
+   "id": "f14416e0d0aba142",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and",
+   "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-12-24T14:14:01+00:00"
+  },
+  {
+   "id": "492c7863ab6468c9",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-12-24T14:14:01+00:00"
+  },
+  {
+   "id": "40a16d8dea1e2b24",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-24T14:14:01+00:00"
   }
  ],
  "posts": [
-  "2026-11-23",
   "2026-11-24",
   "2026-11-25",
   "2026-11-26",
@@ -1360,6 +1391,7 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ]
 }
