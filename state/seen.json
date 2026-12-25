@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "0d4871ea50bb08c5",
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/06/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "source": "cisakev",
-   "kind": "story",
-   "at": "2026-11-09T16:44:50+00:00"
-  },
-  {
-   "id": "7de97ea78190c2c5",
-   "title": "Hackers exploit SSHole OpenSSH flaw to breach Linux systems",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-sshole-openssh-flaw-to-breach-linux-systems/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-11-09T16:44:50+00:00"
-  },
-  {
-   "id": "ac087325b51d3f2c",
-   "title": "CISA Flags SonicWall SonicOS MFA Bypass Flaw Amid Reports of Possible Exploitation",
-   "link": "https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-09T16:44:50+00:00"
-  },
-  {
-   "id": "c14400c1678d8172",
-   "title": "⚡ Weekly Recap: SSHole Exploited, APT Root RCE, Robot Takeovers, 15K Hacked Sites, and More",
-   "link": "https://thehackernews.com/2026/11/weekly-recap-sshole-exploited-apt-root.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-09T16:44:50+00:00"
-  },
-  {
    "id": "cf2bb4ac6ba1d6ee",
    "title": "Google Issues Chrome Security Update for Eighth Actively Exploited Zero-Day of 2026",
    "link": "https://thehackernews.com/2026/11/google-issues-chrome-security-update.html",
@@ -1360,10 +1328,41 @@
    "source": "bleeping",
    "kind": "also",
    "at": "2026-12-24T14:14:01+00:00"
+  },
+  {
+   "id": "c8b029ed46403c9e",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "source": "thn",
+   "kind": "story",
+   "at": "2026-12-25T14:10:33+00:00"
+  },
+  {
+   "id": "b23cc0a0ba9c9beb",
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-12-25T14:10:33+00:00"
+  },
+  {
+   "id": "4143a320d9b4edb8",
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-25T14:10:33+00:00"
+  },
+  {
+   "id": "cac8fa0dfc5fdbeb",
+   "title": "Fidelity becomes latest UK investment platform to report data breach",
+   "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "source": "record",
+   "kind": "also",
+   "at": "2026-12-25T14:10:33+00:00"
   }
  ],
  "posts": [
-  "2026-11-24",
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
@@ -1392,6 +1391,7 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ]
 }
