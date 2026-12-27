@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "5599f1a73ede377b",
-   "title": "Microsoft November 2026 Patch Tuesday fixes 1,235 flaws, Outlook zero-day",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-2026-patch-tuesday-fixes-1-235-flaws-outlook-zero-day/",
-   "source": "bleeping",
-   "kind": "story",
-   "at": "2026-11-11T14:38:31+00:00"
-  },
-  {
-   "id": "6f9294a9ae8c159c",
-   "title": "Cisco BroadWorks and Openwave Flaws Actively Exploited Despite Available Patches",
-   "link": "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-11T14:38:31+00:00"
-  },
-  {
-   "id": "86e01cde02c65d49",
-   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/10/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-   "source": "cisakev",
-   "kind": "also",
-   "at": "2026-11-11T14:38:31+00:00"
-  },
-  {
-   "id": "aa736acec3c7e835",
-   "title": "Hackers Exploit Critical Xen Orchestra Auth Bypass Flaw to Gain Admin Access",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-xen-orchestra.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-11T14:38:31+00:00"
-  },
-  {
    "id": "83e3ad08f77ae99e",
    "title": "CISA Warns of Active Exploitation of OpenSSH, GPUStack, FreeSWITCH, and IBM Flaws",
    "link": "https://thehackernews.com/2026/11/cisa-warns-of-active-exploitation-of.html",
@@ -1360,10 +1328,41 @@
    "source": "bleeping",
    "kind": "also",
    "at": "2026-12-26T13:36:18+00:00"
+  },
+  {
+   "id": "1e8ab4c1cfbc0d63",
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "source": "thn",
+   "kind": "story",
+   "at": "2026-12-27T13:49:11+00:00"
+  },
+  {
+   "id": "96ab50dd9f2ac871",
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-27T13:49:11+00:00"
+  },
+  {
+   "id": "26f1e1fcf5378d49",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-27T13:49:11+00:00"
+  },
+  {
+   "id": "28d7a97531be74ce",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-27T13:49:11+00:00"
   }
  ],
  "posts": [
-  "2026-11-26",
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
@@ -1392,6 +1391,7 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ]
 }
