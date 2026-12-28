@@ -2,70 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "83e3ad08f77ae99e",
-   "title": "CISA Warns of Active Exploitation of OpenSSH, GPUStack, FreeSWITCH, and IBM Flaws",
-   "link": "https://thehackernews.com/2026/11/cisa-warns-of-active-exploitation-of.html",
-   "source": "thn",
-   "kind": "story",
-   "at": "2026-11-12T15:30:20+00:00"
-  },
-  {
-   "id": "3036610f48ceb93d",
-   "title": "November Patch Tuesday: An Overflowing Cornucopia of CVEs",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/november-patch-tuesday-cornucopia-cves",
-   "source": "darkread",
-   "kind": "also",
-   "at": "2026-11-12T15:30:20+00:00"
-  },
-  {
-   "id": "98329ba1e8e43c72",
-   "title": "Exploit Attempts for GPUStack Authentication Bypass (CVE-2026-102895), (Thu, Nov 12th)",
-   "link": "https://isc.sans.edu/diary/rss/33514",
-   "source": "sansisc",
-   "kind": "also",
-   "at": "2026-11-12T15:30:20+00:00"
-  },
-  {
-   "id": "ade2e1ed7a174c5c",
-   "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-   "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-   "source": "krebs",
-   "kind": "also",
-   "at": "2026-11-12T15:30:20+00:00"
-  },
-  {
-   "id": "37cbf7c26bffe979",
-   "title": "Siemens Building Automation and Energy Products",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01",
-   "source": "cisakev",
-   "kind": "story",
-   "at": "2026-11-13T14:48:32+00:00"
-  },
-  {
-   "id": "52ad3fd4065dba05",
-   "title": "Citrix Patches 12 NetScaler and Secure Access Client Flaws, Including Authentication Bypass",
-   "link": "https://thehackernews.com/2026/11/citrix-patches-12-netscaler-and-secure.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-13T14:48:32+00:00"
-  },
-  {
-   "id": "5a47ee7f0ad92a86",
-   "title": "Hackers Exploit PHP2Shell Flaws in Check Point Gateways to Deploy TSGA Backdoor and Wipe ESXi Files",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-13T14:48:32+00:00"
-  },
-  {
-   "id": "83bdf566ef1151f4",
-   "title": "SCKit Malware Turns ScreenConnect Support Sessions Into Potential MSP Attack Paths",
-   "link": "https://thehackernews.com/2026/11/sckit-malware-targets-screenconnect.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-13T14:48:32+00:00"
-  },
-  {
    "id": "cfe826a39bc8b512",
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -1360,10 +1296,41 @@
    "source": "bleeping",
    "kind": "also",
    "at": "2026-12-27T13:49:11+00:00"
+  },
+  {
+   "id": "678d7abae5592dd3",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "source": "secweek",
+   "kind": "story",
+   "at": "2026-12-28T17:05:59+00:00"
+  },
+  {
+   "id": "661e3a23c2e6e6fa",
+   "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+   "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
+   "source": "record",
+   "kind": "also",
+   "at": "2026-12-28T17:05:59+00:00"
+  },
+  {
+   "id": "7b0840b8e0961a7c",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2026-12-28T17:05:59+00:00"
+  },
+  {
+   "id": "d12e6b242e76d367",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2026-12-28T17:05:59+00:00"
   }
  ],
  "posts": [
-  "2026-11-27",
   "2026-11-28",
   "2026-11-29",
   "2026-11-30",
@@ -1392,6 +1359,7 @@
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ]
 }
