@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "cfe826a39bc8b512",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "source": "cisakev",
-   "kind": "story",
-   "at": "2026-11-14T13:44:05+00:00"
-  },
-  {
-   "id": "a1ec55621f7af0dd",
-   "title": "Attackers Exploit UnrealIRCd Flaw That Enables Server-Level Command Injection",
-   "link": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-14T13:44:05+00:00"
-  },
-  {
-   "id": "4f64b874459cdd26",
-   "title": "Attackers Exploit AhsayCBS Flaws to Deploy Sandbox-Evading Python Backdoor",
-   "link": "https://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-14T13:44:05+00:00"
-  },
-  {
-   "id": "28a3035fb3712165",
-   "title": "In Other News: New CISA Director Nominee, Connected Car Hacking, Baker Tilly Data Breach",
-   "link": "https://www.securityweek.com/in-other-news-new-cisa-director-nominee-connected-car-hacking-baker-tilly-data-breach/",
-   "source": "secweek",
-   "kind": "also",
-   "at": "2026-11-14T13:44:05+00:00"
-  },
-  {
    "id": "beb9607857151e95",
    "title": "Siemens Desigo, Gridscale",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02",
@@ -1328,10 +1296,41 @@
    "source": "thn",
    "kind": "also",
    "at": "2026-12-28T17:05:59+00:00"
+  },
+  {
+   "id": "78faf42d23c57c5f",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "source": "thn",
+   "kind": "story",
+   "at": "2026-12-29T15:19:22+00:00"
+  },
+  {
+   "id": "c2d66e2e16383a71",
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-29T15:19:22+00:00"
+  },
+  {
+   "id": "0d4f8b4898ce28a9",
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "source": "secweek",
+   "kind": "also",
+   "at": "2026-12-29T15:19:22+00:00"
+  },
+  {
+   "id": "14758e3cf6217273",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-29T15:19:22+00:00"
   }
  ],
  "posts": [
-  "2026-11-28",
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
@@ -1360,6 +1359,7 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ]
 }
