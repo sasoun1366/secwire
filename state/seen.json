@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "beb9607857151e95",
-   "title": "Siemens Desigo, Gridscale",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02",
-   "source": "cisakev",
-   "kind": "story",
-   "at": "2026-11-15T14:13:01+00:00"
-  },
-  {
-   "id": "72452bba0ac56efa",
-   "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
-   "link": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-11-15T14:13:01+00:00"
-  },
-  {
-   "id": "4e70468572321887",
-   "title": "PTC Patches Critical Windchill and FlexPLM Flaw That Could Enable Remote Code Execution",
-   "link": "https://thehackernews.com/2026/11/ptc-patches-critical-windchill-and.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-15T14:13:01+00:00"
-  },
-  {
-   "id": "7cf650eedeb322d7",
-   "title": "Check Point warns of zero-day flaw exploited for root access",
-   "link": "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-11-15T14:13:01+00:00"
-  },
-  {
    "id": "b3ab19da670816db",
    "title": "Recent UnrealIRCd Vulnerability Exploited in Attacks",
    "link": "https://www.securityweek.com/recent-unrealircd-vulnerability-exploited-in-attacks/",
@@ -1328,10 +1296,41 @@
    "source": "bleeping",
    "kind": "also",
    "at": "2026-12-29T15:19:22+00:00"
+  },
+  {
+   "id": "fb94ed77b542e762",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "source": "thn",
+   "kind": "story",
+   "at": "2026-12-30T14:38:00+00:00"
+  },
+  {
+   "id": "24c459eb54a87b8e",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "cisakev",
+   "kind": "also",
+   "at": "2026-12-30T14:38:00+00:00"
+  },
+  {
+   "id": "e0d24458984171e2",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-30T14:38:00+00:00"
+  },
+  {
+   "id": "f049afc55e7b18a1",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source": "bleeping",
+   "kind": "also",
+   "at": "2026-12-30T14:38:00+00:00"
   }
  ],
  "posts": [
-  "2026-11-29",
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
@@ -1360,6 +1359,7 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ]
 }
