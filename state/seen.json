@@ -2,38 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "b3ab19da670816db",
-   "title": "Recent UnrealIRCd Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/recent-unrealircd-vulnerability-exploited-in-attacks/",
-   "source": "secweek",
-   "kind": "story",
-   "at": "2026-11-16T16:16:31+00:00"
-  },
-  {
-   "id": "a1d32bc1f329f16d",
-   "title": "Lithuanian customs agency restores services after cyberattack, possible data breach",
-   "link": "https://therecord.media/lithuania-customs-agency-cyberattack",
-   "source": "record",
-   "kind": "also",
-   "at": "2026-11-16T16:16:31+00:00"
-  },
-  {
-   "id": "579c6b5133dae7c7",
-   "title": "TSMC employee data breach linked to cloud provider",
-   "link": "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/",
-   "source": "bleeping",
-   "kind": "also",
-   "at": "2026-11-16T16:16:31+00:00"
-  },
-  {
-   "id": "7f8c2da567ccb60f",
-   "title": "New SignDrop Zero-Day Exploit Turns Windows CLFS Security Feature Into SYSTEM Access",
-   "link": "https://thehackernews.com/2026/11/new-signdrop-zero-day-exploit-turns.html",
-   "source": "thn",
-   "kind": "also",
-   "at": "2026-11-16T16:16:31+00:00"
-  },
-  {
    "id": "bf6a9bddb412b3b1",
    "title": "Dorsett Controls InfoScan",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
@@ -1360,10 +1328,41 @@
    "source": "secweek",
    "kind": "also",
    "at": "2026-12-31T14:48:43+00:00"
+  },
+  {
+   "id": "d5345a0ff25a24d4",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "source": "cisakev",
+   "kind": "story",
+   "at": "2027-01-01T15:15:01+00:00"
+  },
+  {
+   "id": "b39e98a5429283f9",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2027-01-01T15:15:01+00:00"
+  },
+  {
+   "id": "9e840a4d7d2afdcc",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2027-01-01T15:15:01+00:00"
+  },
+  {
+   "id": "298e532526339921",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "thn",
+   "kind": "also",
+   "at": "2027-01-01T15:15:01+00:00"
   }
  ],
  "posts": [
-  "2026-12-01",
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
@@ -1392,6 +1391,7 @@
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ]
 }
